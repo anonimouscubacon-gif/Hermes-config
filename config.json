@@ -1,0 +1,82 @@
+{
+  "prices": {
+    "monthlyCup": 2000,
+    "quarterlyCup": 5000
+  },
+  "payment": {
+    "cardCup": "9202 9598 7452 9286",
+    "whatsapp": "+5358124672",
+    "promoBanner": ""
+  },
+  "coupons": [
+    {
+      "code": "LANZAMIENTO",
+      "discountCup": 500,
+      "active": true
+    }
+  ],
+  "revokedDeviceIds": [],
+  "recommendedModels": [
+    {
+      "id": "bartowski/Llama-3.2-1B-Instruct-GGUF/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+      "name": "Llama 3.2 1B (Q4_K_M)",
+      "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+      "filename": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+      "type": "Llama 3.2",
+      "sizeMb": 770,
+      "params": 1235814400,
+      "minRamGb": 3
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "name": "Qwen 2.5 1.5B (Q4_K_M)",
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "type": "Qwen 2.5",
+      "sizeMb": 1068,
+      "params": 1543714304,
+      "minRamGb": 3
+    },
+    {
+      "id": "bartowski/gemma-2-2b-it-GGUF/gemma-2-2b-it-Q4_K_M.gguf",
+      "name": "Gemma 2 2B (Q4_K_M)",
+      "repo": "bartowski/gemma-2-2b-it-GGUF",
+      "filename": "gemma-2-2b-it-Q4_K_M.gguf",
+      "type": "Gemma 2",
+      "sizeMb": 1630,
+      "params": 2614341888,
+      "minRamGb": 4
+    },
+    {
+      "id": "Qwen/Qwen2.5-3B-Instruct-GGUF/qwen2.5-3b-instruct-q4_k_m.gguf",
+      "name": "Qwen 2.5 3B (Q4_K_M)",
+      "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "filename": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "type": "Qwen 2.5",
+      "sizeMb": 2005,
+      "params": 3085938688,
+      "minRamGb": 6
+    },
+    {
+      "id": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "name": "Llama 3.2 3B (Q4_K_M)",
+      "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "filename": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "type": "Llama 3.2",
+      "sizeMb": 1926,
+      "params": 3212749824,
+      "minRamGb": 6
+    }
+  ],
+  "announcement": {
+    "enabled": false,
+    "text": "",
+    "speed": "normal"
+  },
+  "liveBolita": {
+    "enabled": true,
+    "title": "Tiro de la Bolita en vivo",
+    "subtitle": "Ver resultados oficiales (Florida Lottery Pick 3)",
+    "url": "https://floridalottery.com/games/draw-games/pick-3"
+  }
+}
