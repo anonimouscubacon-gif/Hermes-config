@@ -1,7 +1,7 @@
 {
   "prices": {
-    "monthlyCup": 2000,
-    "quarterlyCup": 5000
+    "monthlyCup": 1000,
+    "quarterlyCup": 2500
   },
   "payment": {
     "cardCup": "9202 9598 7452 9286",
@@ -75,6 +75,7 @@
   },
   "liveBolita": {
     "enabled": true,
+    "mode": "auto",
     "title": "Tiro de la Bolita en vivo",
     "subtitle": "Ver resultados oficiales (Florida Lottery Pick 3)",
     "url": "https://floridalottery.com/games/draw-games/pick-3",
