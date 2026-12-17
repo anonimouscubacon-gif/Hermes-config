@@ -1,0 +1,57 @@
+name: Actualizar Tiros de La Bolita (bolita.json)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Sorteo Tarde (Midday) Florida Lottery: 1:30 PM ET
+    # - En EDT (UTC-4): 17:30 UTC -> corre a las 17:50 y 18:20 UTC
+    # - En EST (UTC-5): 18:30 UTC -> corre a las 18:50 y 19:20 UTC
+    - cron: '50 17,18 * * *'
+    - cron: '20 18,19 * * *'
+
+    # Sorteo Noche (Evening) Florida Lottery: 9:45 PM ET
+    # - En EDT (UTC-4): 01:45 UTC -> corre a las 02:05 y 02:35 UTC
+    # - En EST (UTC-5): 02:45 UTC -> corre a las 03:05 y 03:35 UTC
+    - cron: '5 2,3 * * *'
+    - cron: '35 2,3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-bolita-main
+  cancel-in-progress: false
+
+jobs:
+  update-bolita:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout rama main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Consultar Florida Lottery (Pick 3 + Pick 4) y generar bolita.json
+        run: node scripts/update-bolita.mjs
+
+      - name: Hacer commit y push solo si hay sorteo nuevo (sin tocar config.json)
+        run: |
+          if [ -z "$(git status --porcelain -- bolita.json)" ]; then
+            echo "No hay sorteos nuevos en bolita.json. No se realiza commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- bolita.json
+          git commit -m "chore(bolita): actualizar tiro Florida Lottery [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main
