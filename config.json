@@ -77,6 +77,23 @@
     "enabled": true,
     "title": "Tiro de la Bolita en vivo",
     "subtitle": "Ver resultados oficiales (Florida Lottery Pick 3)",
-    "url": "https://floridalottery.com/games/draw-games/pick-3"
-  }
+    "url": "https://floridalottery.com/games/draw-games/pick-3",
+    "tarde": {
+      "fecha": "Hoy",
+      "hora": "1:30 PM",
+      "centena": "-",
+      "fijo": "--",
+      "corr1": "--",
+      "corr2": "--"
+    },
+    "noche": {
+      "fecha": "Hoy",
+      "hora": "9:45 PM",
+      "centena": "-",
+      "fijo": "--",
+      "corr1": "--",
+      "corr2": "--"
+    }
+  },
+  "palImages": []
 }
