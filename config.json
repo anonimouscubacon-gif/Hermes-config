@@ -69,8 +69,8 @@
     }
   ],
   "announcement": {
-    "enabled": false,
-    "text": "",
+    "enabled": true,
+    "text": "Bienvenidos a Poseidón una IA totalmente local, sin que nadie sepa lo que escribes y chateas",
     "speed": "normal"
   },
   "liveBolita": {
