@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T08:45:37.178Z",
+  "updatedAt": "2026-12-22T22:31:49.690Z",
   "source": "lotteryusa",
   "tarde": {
-    "fecha": "21 Dic 2026",
+    "fecha": "22 Dic 2026",
     "hora": "1:30 PM",
-    "centena": "4",
-    "fijo": "65",
-    "corr1": "08",
-    "corr2": "16"
+    "centena": "5",
+    "fijo": "74",
+    "corr1": "99",
+    "corr2": "82"
   },
   "noche": {
     "fecha": "21 Dic 2026",
