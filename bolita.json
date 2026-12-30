@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:53:38.652Z",
+  "updatedAt": "2026-12-30T09:14:25.447Z",
   "source": "lotteryusa",
   "tarde": {
     "fecha": "29 Dic 2026",
@@ -10,11 +10,11 @@
     "corr2": "99"
   },
   "noche": {
-    "fecha": "28 Dic 2026",
+    "fecha": "29 Dic 2026",
     "hora": "9:45 PM",
-    "centena": "1",
-    "fijo": "37",
-    "corr1": "23",
-    "corr2": "79"
+    "centena": "9",
+    "fijo": "42",
+    "corr1": "98",
+    "corr2": "98"
   }
 }
